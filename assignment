@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Homepage</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS Reset for consistent styling across browsers */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ELEMENT SELECTOR - Styling all paragraphs */
+p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+/* ID SELECTOR - Styling the main title */
+#main-title {
+    color: #2c3e50;
+    text-align: center;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #3498db;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation styling */
+nav {
+    background-color: #2c3e50;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    padding: 0;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 18px 30px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #3498db;
+    color: white;
+}
+
+nav a i {
+    margin-right: 10px;
+}
+
+/* Intro section styling */
+.intro-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.intro-section h2 {
+    color: #2c3e50;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.image-container {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.image-container img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.caption {
+    font-style: italic;
+    color: #7f8c8d;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+/* CLASS SELECTOR - Styling the info box */
+.info-box {
+    background-color: #e8f4fc;
+    color: #2c3e50;
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-align: left;
+    
+    /* BOX MODEL PROPERTIES */
+    padding: 30px; /* Space inside the box */
+    border: 3px solid #3498db; /* Border around the box */
+    border-radius: 10px; /* Rounded corners */
+    margin: 40px 0; /* Space outside the box */
+    
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.2);
+}
+
+.info-box h2 {
+    color: #2980b9;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.info-box ul {
+    margin: 20px 0 20px 30px;
+}
+
+.info-box li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+/* Footer styling */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    
+    #main-title {
+        font-size: 2.2rem;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    nav a {
+        width: 100%;
+        text-align: center;
+        padding: 15px;
+    }
+    
+    .intro-section, .info-box {
+        padding: 20px;
+    }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1 id="main-title"> Welcome to My Homepage </h1>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#"><i class="fas fa-user"></i> About Me</a></li>
+            <li><a href="#"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <section class="intro-section">
+            <h2>Hello, I'm BINI!</h2>
+            <p>I'm a web development beginner who loves creating clean, functional websites. I'm currently learning HTML and CSS, and I'm excited to build my skills further. When I'm not coding, I enjoy photography, hiking, and trying out new coffee shops in my city.</p>
+            
+            <div class="image-container">
+                <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Person working on a laptop with code on screen">
+                <p class="caption">Working on my latest web project</p>
+            </div>
+        </section>
+        
+        <section id="info-box" class="info-box">
+            <h2>My Learning Journey</h2>
+            <p>This box demonstrates various CSS styling techniques including:</p>
+            <ul>
+                <li>Class selectors for reusable styling</li>
+                <li>ID selectors for unique elements</li>
+                <li>Box model properties (margin, padding, border)</li>
+                <li>Text and color styling</li>
+            </ul>
+            <p>I'm enjoying the process of learning how to make web pages look great!</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>© 2023 My Simple Homepage. Created for learning purposes.</p>
+    </footer>
+</body>
+</html>
